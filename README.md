@@ -18,6 +18,12 @@ A complete, bottom-up 3D quadcopter drone mechanical assembly designed, modeled,
   <img src="media/Drone_Full_Assembly_Isometric_View.png" alt="Quadcopter Fully Assembled Isometric View" width="85%">
 </p>
 
+### Custom Component 3D Gallery
+Individually modeled SOLIDWORKS parts across airframe, propulsion, avionics, and 3D-swept wiring:
+<p align="center">
+  <img src="media/Drone_Components_Showcase.png" alt="Custom SolidWorks Component Gallery" width="95%">
+</p>
+
 ### Exploded Assembly & Kinematics Animation
 <p align="center">
   <img src="media/SolidWorks_Drone_Assembly_Animation.gif" alt="Quadcopter Exploded View Animation" width="85%">
