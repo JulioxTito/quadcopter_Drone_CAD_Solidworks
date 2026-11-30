@@ -1,54 +1,102 @@
-# Quadcopter Drone Mechanical CAD Assembly
+# Quadcopter Drone — Full Mechanical CAD Assembly (SOLIDWORKS)
 
-Custom 3D quadcopter drone designed, modeled, and assembled in **SOLIDWORKS**. The design integrates truss-reinforced lightweight arms, vibration-isolated electronic mounts, and a multi-tier central chassis for avionics and power distribution.
-
----
-
-## Visualizations
-
-### Exploded Assembly & Kinematics
-<p align="center">
-  <img src="media/SolidWorks_Drone_Assembly_Animation.gif" alt="Quadcopter Exploded View Animation" width="750">
+<p align="left">
+  <img src="https://img.shields.io/badge/CAD-SOLIDWORKS-e31837?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SOLIDWORKS">
+  <img src="https://img.shields.io/badge/Assembly-82%20Total%20Instances-blue?style=for-the-badge" alt="82 Instances">
+  <img src="https://img.shields.io/badge/Custom%20Parts-19%20Unique%20SLDPRT-green?style=for-the-badge" alt="19 Custom Parts">
+  <img src="https://img.shields.io/badge/Deliverables-SLDASM%20%7C%20SLDDRW%20%7C%20STL%20%7C%20BOM-purple?style=for-the-badge" alt="Deliverables">
 </p>
 
-### Assembled Isometric View
+A complete, bottom-up 3D quadcopter drone mechanical assembly designed, modeled, and documented from the ground up in **Dassault Systèmes SOLIDWORKS**. Every structural frame plate, truss arm, brushless motor, propeller, ESC housing, power distribution board, wire harness, and fastener was individually modeled across **19 custom `.SLDPRT` files** and mated into an **82-instance full assembly** (`Final Project Drone.SLDASM`).
+
+---
+
+## Visual Showcase
+
+### Full Assembled Isometric View
 <p align="center">
-  <img src="media/Drone_Full_Assembly_Isometric_View.png" alt="Quadcopter Fully Assembled View" width="750">
+  <img src="media/Drone_Full_Assembly_Isometric_View.png" alt="Quadcopter Fully Assembled Isometric View" width="85%">
 </p>
-### Engineering Drawing & Bill of Materials (BOM)
+
+### Exploded Assembly & Kinematics Animation
 <p align="center">
-  <img src="media/Drone_Engineering_Drawing_BOM.png" alt="Quadcopter Engineering Drawing and BOM" width="750">
+  <img src="media/SolidWorks_Drone_Assembly_Animation.gif" alt="Quadcopter Exploded View Animation" width="85%">
 </p>
 
----
+### ANSI Size-B Engineering Drawing & BOM
+Full multi-view orthographic, isometric, and exploded assembly drawing (`1:5` scale) with complete Bill of Materials:
+<p align="center">
+  <img src="media/Drone_Engineering_Drawing_BOM.png" alt="Quadcopter Engineering Drawing and BOM" width="90%">
+</p>
 
-## Subsystems & Architecture
-
-* **Structural Airframe:**
-  * Modular multi-plate central chassis housing the flight controller stack and power distribution.
-  * Webbed truss motor arms optimized for high torsional stiffness while minimizing overall airframe weight.
-  * Fastened standoffs and hardware interface points providing clearance for wire routing.
-
-* **Propulsion & Actuation:**
-  * 4× Brushless DC outrunner motors with threaded collet prop adapters.
-  * Matched dual-blade aerodynamic propellers.
-  * Individual arm-mounted Electronic Speed Controller (ESC) bays with direct motor lead routing.
-
-* **Avionics & Power Integration:**
-  * Top-mounted modular battery tray designed for LiPo balance and center-of-gravity (CG) stability.
-  * Central internal bay for flight controller board mounting, receiver, and sensor routing.
+* 📄 **[Download Full Vector Engineering Drawing (PDF)](media/Quadcopter_Assembly_Drawing.PDF)**
+* 🧊 **[View Interactive 3D Assembly Mesh (`Final Project Drone.STL`)](Final%20Project%20Drone.STL)** *(Renders directly in GitHub's 3D viewer)*
 
 ---
 
-## CAD Modeling Details
+## Complete Bill of Materials (BOM) — 19 Custom Parts (82 Instances)
 
-* **Software:** Dassault Systèmes SOLIDWORKS
-* **Techniques Used:** Parametric Part Modeling, Bottom-Up Assembly, Mechanical Mates, Interference Detection, Exploded View Animations, PhotoView 360 / Visualize Rendering.
-* **Deliverables:** High-resolution renders, exploded assembly animations, and single combined assembly mesh export (`.STL`).
+Every component in the assembly was modeled in SOLIDWORKS and constrained using concentric, coincident, distance, and symmetry mates:
+
+| Item | Part File | Qty | Subsystem | Modeling & Design Highlights |
+| :---: | :--- | :---: | :--- | :--- |
+| **1** | [`Spider Base.SLDPRT`](cad/Spider%20Base.SLDPRT) | 1 | Airframe | Lower structural chassis plate with weight-relief cutouts, arm mounting flanges, and FC standoff holes |
+| **2** | [`Spider Arm.SLDPRT`](cad/Spider%20Arm.SLDPRT) | 4 | Airframe | Lightweight webbed triangular truss arms engineered for high torsional stiffness and motor mounting |
+| **3** | [`Spider Top.SLDPRT`](cad/Spider%20Top.SLDPRT) | 1 | Airframe | Upper chassis deck providing structural bridging, battery mounting surface, and internal bay protection |
+| **4** | [`Piller.SLDPRT`](cad/Piller.SLDPRT) | 4 | Airframe | Vertical chassis standoffs separating the lower and upper decks to create the avionics bay |
+| **5** | [`Spacer.SLDPRT`](cad/Spacer.SLDPRT) | 4 | Airframe | Precision mounting spacers for board stack clearance |
+| **6** | [`Motor.SLDPRT`](cad/Motor.SLDPRT) | 4 | Propulsion | Detailed brushless DC outrunner motor featuring stator bell, cooling vents, internal copper windings, and shaft |
+| **7** | [`Fan.SLDPRT`](cad/Fan.SLDPRT) | 4 | Propulsion | Lofted dual-blade aerodynamic propeller with contoured airfoil pitch |
+| **8** | [`Spinner.SLDPRT`](cad/Spinner.SLDPRT) | 4 | Propulsion | Threaded prop adapter collet and aerodynamic nose cone |
+| **9** | [`Distribution board.SLDPRT`](cad/Distribution%20board.SLDPRT) | 2 | Avionics & Power | Internal power distribution and flight controller PCB stack models |
+| **10** | [`Electrical Units.SLDPRT`](cad/Electrical%20Units.SLDPRT) | 1 | Avionics & Power | Central avionics / flight controller module with pin headers and SMD components |
+| **11** | [`Electrical Unit 2.SLDPRT`](cad/Electrical%20Unit%202.SLDPRT) | 3 | Avionics & Power | Arm/bay-mounted Electronic Speed Controller (ESC) modules |
+| **12** | [`Electrical Connector.SLDPRT`](cad/Electrical%20Connector.SLDPRT) | 4 | Avionics & Power | Multi-pin wire-to-board power and signal connectors |
+| **13** | [`Battery.SLDPRT`](cad/Battery.SLDPRT) | 1 | Avionics & Power | Top-mounted LiPo battery pack positioned at the center of gravity (CG) |
+| **14** | [`Battery Wire.SLDPRT`](cad/Battery%20Wire.SLDPRT) | 1 | Wiring | 3D swept power harness routing from battery pack to distribution bay |
+| **15** | [`Wires.SLDPRT`](cad/Wires.SLDPRT) | 4 | Wiring | 3D swept motor-to-ESC phase leads routed cleanly along the underside of each truss arm |
+| **16** | [`Screw.SLDPRT`](cad/Screw.SLDPRT) | 4 | Hardware | Custom-modeled chassis mounting screws |
+| **17** | [`Screw 2.SLDPRT`](cad/Screw%202.SLDPRT) | 8 | Hardware | Custom-modeled frame assembly fasteners |
+| **18** | [`Screw  3.SLDPRT`](cad/Screw%20%203.SLDPRT) | 12 | Hardware | Custom-modeled arm and motor retention screws |
+| **19** | [`Hex Nut.SLDPRT`](cad/Hex%20Nut.SLDPRT) | 16 | Hardware | Custom-modeled hex nuts for prop shafts and frame joints |
 
 ---
 
-## 3D CAD Files
+## Subsystem Breakdown
 
-* **Complete Assembly STL:** [`Final Project Drone.STL`](Final%20Project%20Drone.STL) *(Interactive 3D viewable directly on GitHub)*
-* **Visual Media:** High-resolution renders and kinematics are available in the [`media/`](media/) directory.
+* **Structural Airframe (`Spider Base`, `Spider Top`, `Spider Arm`, `Piller`):**
+  * Two-tier sandwich chassis enclosing the avionics stack and power distribution boards.
+  * Four triangular-truss motor arms designed to maximize stiffness-to-weight ratio while providing under-arm clearance for motor wiring.
+* **Propulsion & Actuation (`Motor`, `Fan`, `Spinner`):**
+  * 4× brushless outrunner motors with modeled stator bells, copper coil windings, and collet prop adapters (`Spinner`) securing lofted 2-blade propellers (`Fan`).
+* **Avionics, Power & 3D Routing (`Distribution board`, `Electrical Units`, `Battery`, `Wires`):**
+  * Top-mounted LiPo battery aligned over the geometric center of gravity.
+  * 3D spline-swept wire harnesses connecting ESCs to motors and battery to the central power distribution stack.
+
+---
+
+## Repository Structure
+
+```text
+quadcopter_Drone_CAD_Solidworks/
+├── cad/                                      # Native SOLIDWORKS source files
+│   ├── Final Project Drone.SLDASM            # Master 82-instance top-level assembly
+│   ├── Drawing.SLDDRW                        # ANSI Size-B engineering drawing & BOM
+│   └── *.SLDPRT                              # All 19 custom-modeled part files
+├── media/
+│   ├── Drone_Full_Assembly_Isometric_View.png
+│   ├── SolidWorks_Drone_Assembly_Animation.gif
+│   ├── Drone_Engineering_Drawing_BOM.png
+│   └── Quadcopter_Assembly_Drawing.PDF
+├── Final Project Drone.STL                   # Interactive 3D mesh export
+└── README.md
+```
+
+---
+
+## Author
+
+**Julio Tito**  
+*Electrical & Computer Engineering | Rutgers University*  
+* **GitHub:** [github.com/JulioxTito](https://github.com/JulioxTito)  
+* **LinkedIn:** [linkedin.com/in/juliotito](http://www.linkedin.com/in/juliotito)
