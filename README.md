@@ -35,6 +35,7 @@ Full multi-view orthographic, isometric, and exploded assembly drawing (`1:5` sc
   <img src="media/Drone_Engineering_Drawing_BOM.png" alt="Quadcopter Engineering Drawing and BOM" width="90%">
 </p>
 
+* 📄 **[Download iPad Interview Portfolio Showcase (PDF)](media/Quadcopter_Drone_Portfolio_Showcase.pdf)** *(6-page visual presentation packet)*
 * 📄 **[Download Full Vector Engineering Drawing (PDF)](media/Quadcopter_Assembly_Drawing.PDF)**
 * 🧊 **[View Interactive 3D Assembly Mesh (`Final Project Drone.STL`)](Final%20Project%20Drone.STL)** *(Renders directly in GitHub's 3D viewer)*
 
